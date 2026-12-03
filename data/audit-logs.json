@@ -1,17 +1,5 @@
 [
   {
-    "id": "c5c43185-7a01-4217-91dc-6574cf6bc956",
-    "userId": "usr_elena",
-    "action": "update",
-    "entityType": "content_block",
-    "entityId": "blk_site_images",
-    "metadata": {
-      "key": "site-images"
-    },
-    "ipAddress": null,
-    "createdAt": "2026-04-26T21:21:21.410Z"
-  },
-  {
     "id": "770993c9-ea46-4fa2-b6df-74f1be47740a",
     "userId": "usr_elena",
     "action": "update",
@@ -6194,5 +6182,19 @@
     },
     "ipAddress": null,
     "createdAt": "2026-11-09T10:14:25.916Z"
+  },
+  {
+    "id": "7d556b0f-a69b-455a-8f9d-6d5912342f3b",
+    "userId": null,
+    "action": "create",
+    "entityType": "applicant",
+    "entityId": "a0163e7f-fa96-4600-a0e1-306c3fca2c8f",
+    "metadata": {
+      "name": "Samwiel  Shehata ",
+      "position": "Pflegefachkraft",
+      "jobPostingId": "job_pflegefachkraft"
+    },
+    "ipAddress": null,
+    "createdAt": "2026-12-03T14:45:01.892Z"
   }
 ]
