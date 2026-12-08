@@ -412,11 +412,11 @@
       "experience": "1",
       "motivation": "",
       "source": "website",
-      "status": "NEU_EINGEGANGEN",
+      "status": "GESICHTET",
       "assignedToId": null,
       "jobPostingId": "job_pflegefachkraft",
       "createdAt": "2026-12-03T14:44:50.364Z",
-      "updatedAt": "2026-12-03T14:44:50.364Z"
+      "updatedAt": "2026-12-08T14:17:07.832Z"
     }
   ],
   "notes": [],
@@ -627,6 +627,15 @@
       "changedById": "usr_admin",
       "note": "Automatisch quittiert (Eingang angeklickt)",
       "changedAt": "2026-11-06T10:45:42.409Z"
+    },
+    {
+      "id": "96a7caa5-7ff3-4a1e-8365-ca50fed31023",
+      "applicantId": "a0163e7f-fa96-4600-a0e1-306c3fca2c8f",
+      "fromStatus": "NEU_EINGEGANGEN",
+      "toStatus": "GESICHTET",
+      "changedById": "usr_management",
+      "note": "Automatisch: Detailansicht geöffnet",
+      "changedAt": "2026-12-08T14:17:07.832Z"
     }
   ],
   "documents": [
