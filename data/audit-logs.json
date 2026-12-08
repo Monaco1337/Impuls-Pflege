@@ -1,17 +1,5 @@
 [
   {
-    "id": "770993c9-ea46-4fa2-b6df-74f1be47740a",
-    "userId": "usr_elena",
-    "action": "update",
-    "entityType": "content_block",
-    "entityId": "blk_site_images",
-    "metadata": {
-      "key": "site-images"
-    },
-    "ipAddress": null,
-    "createdAt": "2026-04-26T21:21:21.498Z"
-  },
-  {
     "id": "ae5958af-2452-4cba-b2ed-43cce5d68120",
     "userId": "usr_elena",
     "action": "update",
@@ -6196,5 +6184,19 @@
     },
     "ipAddress": null,
     "createdAt": "2026-12-03T14:45:01.892Z"
+  },
+  {
+    "id": "66feb952-9998-4b95-9c71-48e288ef10f8",
+    "userId": "usr_management",
+    "action": "status_change",
+    "entityType": "applicant",
+    "entityId": "a0163e7f-fa96-4600-a0e1-306c3fca2c8f",
+    "metadata": {
+      "fromStatus": "NEU_EINGEGANGEN",
+      "toStatus": "GESICHTET",
+      "source": "detail_open"
+    },
+    "ipAddress": null,
+    "createdAt": "2026-12-08T14:17:18.066Z"
   }
 ]
