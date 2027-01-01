@@ -1,17 +1,5 @@
 [
   {
-    "id": "2f393afa-df79-4e8f-b986-293774b82ff9",
-    "userId": "usr_elena",
-    "action": "update",
-    "entityType": "content_block",
-    "entityId": "blk_site_images",
-    "metadata": {
-      "key": "site-images"
-    },
-    "ipAddress": null,
-    "createdAt": "2026-04-26T21:21:21.772Z"
-  },
-  {
     "id": "a2464f52-cfe1-4a35-9ca6-c9c5251eea3f",
     "userId": "usr_elena",
     "action": "update",
@@ -6202,5 +6190,19 @@
     },
     "ipAddress": null,
     "createdAt": "2026-12-12T06:54:47.831Z"
+  },
+  {
+    "id": "2c8dd95b-aa65-4d89-bd65-9901c926e2c9",
+    "userId": null,
+    "action": "create",
+    "entityType": "applicant",
+    "entityId": "de55e2e1-2f2c-4ed0-a4ea-94017c9816d2",
+    "metadata": {
+      "name": "Seyda Elci",
+      "position": "Pflegefachkraft",
+      "jobPostingId": "job_pflegefachkraft"
+    },
+    "ipAddress": null,
+    "createdAt": "2027-01-01T19:59:53.445Z"
   }
 ]
